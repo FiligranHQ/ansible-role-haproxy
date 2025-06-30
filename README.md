@@ -151,7 +151,7 @@ haproxy_stats: true
 haproxy_stats_port: 1936
 haproxy_stats_bind_addr: "0.0.0.0"
 
-# Default setttings for HAProxy.
+# Default settings for HAProxy.
 haproxy_retries: 3
 haproxy_timeout_http_request: 10s
 haproxy_timeout_connect: 10s
