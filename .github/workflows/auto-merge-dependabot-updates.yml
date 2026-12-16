@@ -8,6 +8,7 @@ name: Auto Merge Dependency Updates
 on:
   - pull_request
 
+# Same permissions as upstream buluma/ansible-role-*: .github/workflows/dependabot_automerge.yml
 permissions:
   contents: write
   pull-requests: write
